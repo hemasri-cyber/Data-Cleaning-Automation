@@ -1,0 +1,501 @@
+Customer_ID,Customer_Name,Age,Gender,City,Purchase_Amount,Payment_Method,Order_Status,Email
+CUST0001,Ananya,24.0,Male,Salem,1165.43,Upi,Completed,user1@example.com
+CUST0002,Divya,55.0,Male,Coimbatore,7009.37,Upi,Completed,user2@example.com
+CUST0003,Karthik,72.0,Unknown,Coimbatore,2153.19,Credit Card,Pending,user3@example.com
+CUST0004,Arun,67.0,Female,Madurai,2496.82,Credit Card,Pending,user4@example.com
+CUST0005,Arun,33.0,Male,Trichy,9576.17,Upi,Completed,user5@example.com
+CUST0006,Divya,43.0,Female,Coimbatore,6045.68,Upi,Pending,user6@example.com
+CUST0007,Ananya,48.0,Female,Coimbatore,13847.32,Cash,Pending,user7@example.com
+CUST0008,Karthik,32.0,Female,Salem,4957.56,Upi,Pending,user8@example.com
+CUST0009,Rahul,33.0,Male,Coimbatore,7373.34,Cash,Completed,user9@example.com
+CUST0010,Ananya,31.0,Female,Trichy,7051.22,Unknown,Pending,user10@example.com
+CUST0011,Meena,74.0,Female,Madurai,9984.28,Upi,Pending,user11@example.com
+CUST0012,John,60.0,Male,Unknown,9095.51,Cash,Cancelled,user12@example.com
+CUST0013,Karthik,65.0,Female,Chennai,7223.56,Credit Card,Completed,user13@example.com
+CUST0014,Divya,64.0,Female,Madurai,14263.4,Upi,Completed,user14@example.com
+CUST0015,Karthik,72.0,Female,Coimbatore,5305.03,Upi,Pending,user15@example.com
+CUST0016,Divya,24.0,Female,Coimbatore,2864.22,Upi,Pending,user16@example.com
+CUST0017,Meena,68.0,Male,Salem,10251.89,Cash,Completed,user17@example.com
+CUST0018,Unknown,21.0,Male,Chennai,12728.61,Debit Card,Pending,user18@example.com
+CUST0019,Divya,45.0,Male,Salem,843.74,Cash,Completed,user19@example.com
+CUST0020,Arun,51.0,Male,Salem,6882.08,Upi,Pending,user20@example.com
+CUST0021,Meena,38.0,Male,Coimbatore,13414.19,Upi,Pending,user21@example.com
+CUST0022,Priya,26.0,Male,Trichy,11306.87,Credit Card,Pending,user22@example.com
+CUST0023,Rahul,28.0,Female,Coimbatore,14879.16,Unknown,Pending,user23@example.com
+CUST0024,John,65.0,Female,Coimbatore,8088.35,Debit Card,Completed,user24@example.com
+CUST0025,Divya,36.0,Male,Trichy,9984.94,Upi,Pending,user25@example.com
+CUST0026,Karthik,35.0,Male,Chennai,4711.58,Unknown,Pending,user26@example.com
+CUST0027,Arun,70.0,Male,Madurai,14226.15,Credit Card,Completed,user27@example.com
+CUST0028,Divya,26.0,Female,Chennai,5653.45,Upi,Completed,user28@example.com
+CUST0029,Meena,70.0,Female,Chennai,11143.03,Debit Card,Completed,user29@example.com
+CUST0030,Arun,70.0,Male,Coimbatore,6196.32,Credit Card,Completed,user30@example.com
+CUST0031,Arun,52.0,Male,Chennai,8536.83,Upi,Pending,user31@example.com
+CUST0032,Rahul,27.0,Female,Chennai,10866.79,Debit Card,Completed,user32@example.com
+CUST0033,Ananya,26.0,Male,Coimbatore,7756.78,Cash,Completed,user33@example.com
+CUST0034,Meena,34.0,Female,Coimbatore,13629.52,Credit Card,Pending,user34@example.com
+CUST0035,John,50.0,Male,Chennai,6434.69,Credit Card,Completed,user35@example.com
+CUST0036,Ananya,26.0,Male,Chennai,9794.31,Credit Card,Completed,user36@example.com
+CUST0037,Divya,43.0,Female,Coimbatore,5299.85,Upi,Completed,user37@example.com
+CUST0038,Divya,24.0,Male,Chennai,6270.31,Credit Card,Completed,user38@example.com
+CUST0039,Priya,48.0,Male,Trichy,6740.74,Debit Card,Cancelled,user39@example.com
+CUST0040,Karthik,19.0,Male,Trichy,2105.65,Debit Card,Pending,user40@example.com
+CUST0041,Rahul,58.0,Male,Salem,1602.92,Upi,Completed,user41@example.com
+CUST0042,Divya,21.0,Female,Coimbatore,10095.48,Debit Card,Cancelled,user42@example.com
+CUST0043,Karthik,29.0,Male,Chennai,9918.89,Debit Card,Completed,user43@example.com
+CUST0044,Priya,27.0,Male,Salem,10027.92,Cash,Completed,user44@example.com
+CUST0045,Ananya,65.0,Male,Coimbatore,541.56,Debit Card,Completed,user45@example.com
+CUST0046,John,21.0,Male,Trichy,7373.34,Credit Card,Completed,user46@example.com
+CUST0047,Arun,42.0,Female,Trichy,3167.7,Upi,Cancelled,user47@example.com
+CUST0048,John,51.0,Female,Unknown,11727.73,Upi,Pending,user48@example.com
+CUST0049,Karthik,47.0,Male,Salem,12944.3,Debit Card,Pending,user49@example.com
+CUST0050,Divya,56.0,Male,Unknown,3888.54,Upi,Completed,user50@example.com
+CUST0051,Divya,63.0,Female,Coimbatore,7373.34,Credit Card,Cancelled,user51@example.com
+CUST0052,Rahul,40.0,Male,Chennai,2158.1,Debit Card,Cancelled,user52@example.com
+CUST0053,Priya,65.0,Female,Salem,4308.5,Upi,Pending,user53@example.com
+CUST0054,Arun,36.0,Female,Trichy,2295.15,Upi,Completed,user54@example.com
+CUST0055,Arun,74.0,Male,Salem,4431.93,Upi,Cancelled,user55@example.com
+CUST0056,Ananya,46.0,Female,Coimbatore,10202.36,Upi,Cancelled,user56@example.com
+CUST0057,Meena,59.0,Male,Coimbatore,13677.32,Upi,Completed,user57@example.com
+CUST0058,Unknown,67.0,Male,Chennai,3237.21,Credit Card,Pending,user58@example.com
+CUST0059,Karthik,63.0,Male,Coimbatore,8245.67,Upi,Completed,user59@example.com
+CUST0060,Karthik,66.0,Female,Chennai,10595.52,Debit Card,Cancelled,user60@example.com
+CUST0061,John,48.0,Male,Madurai,14305.61,Debit Card,Completed,user61@example.com
+CUST0062,Karthik,20.0,Male,Coimbatore,9248.39,Debit Card,Completed,user62@example.com
+CUST0063,Priya,46.0,Male,Coimbatore,4012.83,Upi,Cancelled,user63@example.com
+CUST0064,John,28.0,Male,Coimbatore,9475.8,Credit Card,Completed,Not Provided
+CUST0065,Arun,68.0,Male,Salem,4977.24,Unknown,Completed,user65@example.com
+CUST0066,Priya,31.0,Male,Salem,14647.89,Cash,Pending,user66@example.com
+CUST0067,John,30.0,Female,Coimbatore,6145.22,Upi,Cancelled,user67@example.com
+CUST0068,Priya,32.0,Female,Trichy,10360.06,Upi,Completed,user68@example.com
+CUST0069,Ananya,47.0,Male,Coimbatore,592.61,Credit Card,Completed,user69@example.com
+CUST0070,Arun,50.0,Male,Coimbatore,6150.91,Credit Card,Pending,user70@example.com
+CUST0071,Divya,72.0,Male,Chennai,13157.84,Upi,Completed,user71@example.com
+CUST0072,Rahul,41.0,Female,Madurai,9250.85,Upi,Pending,user72@example.com
+CUST0073,Arun,34.0,Male,Chennai,7373.34,Debit Card,Completed,user73@example.com
+CUST0074,Rahul,20.0,Female,Chennai,14055.08,Upi,Pending,user74@example.com
+CUST0075,Karthik,18.0,Male,Coimbatore,12846.27,Cash,Pending,user75@example.com
+CUST0076,Arun,39.0,Male,Madurai,5002.68,Upi,Completed,user76@example.com
+CUST0077,Priya,70.0,Male,Salem,8282.09,Credit Card,Completed,user77@example.com
+CUST0078,Rahul,47.0,Male,Chennai,7474.91,Upi,Pending,user78@example.com
+CUST0079,Meena,68.0,Male,Chennai,9574.99,Debit Card,Pending,user79@example.com
+CUST0080,Karthik,23.0,Female,Trichy,5178.14,Upi,Completed,user80@example.com
+CUST0081,John,23.0,Female,Madurai,3852.02,Upi,Pending,Not Provided
+CUST0082,Arun,65.0,Female,Coimbatore,13711.91,Upi,Completed,user82@example.com
+CUST0083,Rahul,24.0,Female,Salem,13877.15,Debit Card,Pending,user83@example.com
+CUST0084,Divya,20.0,Female,Madurai,12689.01,Debit Card,Pending,user84@example.com
+CUST0085,Karthik,41.0,Female,Trichy,14678.52,Upi,Completed,user85@example.com
+CUST0086,Karthik,70.0,Female,Madurai,11238.63,Upi,Pending,user86@example.com
+CUST0087,Ananya,57.0,Male,Chennai,11528.84,Debit Card,Cancelled,user87@example.com
+CUST0088,Priya,23.0,Female,Chennai,11498.2,Debit Card,Completed,user88@example.com
+CUST0089,Divya,65.0,Female,Coimbatore,7338.96,Debit Card,Completed,user89@example.com
+CUST0090,Divya,66.0,Male,Chennai,6982.67,Upi,Pending,user90@example.com
+CUST0091,Arun,47.0,Female,Chennai,3793.34,Upi,Completed,user91@example.com
+CUST0092,Divya,69.0,Male,Madurai,9761.08,Upi,Pending,user92@example.com
+CUST0093,Divya,31.0,Female,Madurai,4517.47,Upi,Pending,user93@example.com
+CUST0094,Arun,73.0,Male,Chennai,4052.67,Debit Card,Cancelled,user94@example.com
+CUST0095,Unknown,36.0,Female,Trichy,7373.34,Credit Card,Pending,user95@example.com
+CUST0096,Priya,63.0,Male,Coimbatore,6297.24,Upi,Pending,user96@example.com
+CUST0097,Rahul,51.0,Female,Trichy,3478.13,Debit Card,Pending,user97@example.com
+CUST0098,Karthik,62.0,Male,Chennai,12286.83,Debit Card,Cancelled,user98@example.com
+CUST0099,Karthik,53.0,Male,Chennai,12943.41,Debit Card,Pending,user99@example.com
+CUST0100,Rahul,5.0,Male,Trichy,2723.57,Debit Card,Completed,user100@example.com
+CUST0101,Divya,53.0,Male,Madurai,360.73,Upi,Cancelled,user101@example.com
+CUST0102,Rahul,62.0,Male,Chennai,5207.92,Credit Card,Completed,user102@example.com
+CUST0103,Divya,60.0,Female,Chennai,12013.28,Unknown,Completed,user103@example.com
+CUST0104,Ananya,47.0,Male,Madurai,12627.81,Upi,Completed,user104@example.com
+CUST0105,Divya,65.0,Female,Chennai,2290.35,Upi,Pending,user105@example.com
+CUST0106,Divya,48.0,Female,Coimbatore,11671.45,Debit Card,Completed,user106@example.com
+CUST0107,Divya,36.0,Female,Coimbatore,1956.64,Credit Card,Pending,user107@example.com
+CUST0108,Karthik,47.0,Female,Trichy,6003.42,Upi,Completed,user108@example.com
+CUST0109,Arun,73.0,Female,Coimbatore,14979.49,Credit Card,Completed,user109@example.com
+CUST0110,Karthik,66.0,Male,Chennai,3090.71,Debit Card,Completed,user110@example.com
+CUST0111,Priya,65.0,Female,Chennai,2520.96,Cash,Cancelled,user111@example.com
+CUST0112,Divya,44.0,Female,Coimbatore,6486.3,Upi,Completed,user112@example.com
+CUST0113,Meena,62.0,Female,Trichy,9390.11,Credit Card,Completed,user113@example.com
+CUST0114,Arun,39.0,Female,Trichy,14010.29,Credit Card,Completed,user114@example.com
+CUST0115,Meena,57.0,Female,Chennai,14717.11,Upi,Completed,user115@example.com
+CUST0116,Meena,54.0,Male,Coimbatore,1277.2,Upi,Cancelled,user116@example.com
+CUST0117,Ananya,32.0,Female,Chennai,2285.46,Cash,Completed,user117@example.com
+CUST0118,Rahul,33.0,Female,Salem,11913.39,Cash,Cancelled,user118@example.com
+CUST0119,Rahul,21.0,Male,Chennai,4241.82,Credit Card,Cancelled,user119@example.com
+CUST0120,Ananya,25.0,Male,Coimbatore,13301.52,Credit Card,Completed,user120@example.com
+CUST0121,Arun,42.0,Male,Coimbatore,10035.94,Cash,Pending,user121@example.com
+CUST0122,Karthik,45.0,Unknown,Chennai,1899.71,Credit Card,Pending,user122@example.com
+CUST0123,Karthik,27.0,Female,Coimbatore,12529.81,Upi,Pending,user123@example.com
+CUST0124,Arun,41.0,Female,Unknown,2851.26,Cash,Cancelled,user124@example.com
+CUST0125,Unknown,52.0,Female,Salem,6496.56,Upi,Pending,user125@example.com
+CUST0126,Meena,31.0,Female,Coimbatore,8394.73,Credit Card,Completed,user126@example.com
+CUST0127,Ananya,37.0,Female,Trichy,7636.3,Upi,Completed,user127@example.com
+CUST0128,Divya,38.0,Female,Trichy,10370.9,Credit Card,Pending,user128@example.com
+CUST0129,Meena,46.0,Female,Madurai,9877.13,Cash,Pending,user129@example.com
+CUST0130,Karthik,38.0,Female,Chennai,14882.62,Upi,Pending,user130@example.com
+CUST0131,Meena,60.0,Male,Trichy,14991.47,Upi,Cancelled,user131@example.com
+CUST0132,Meena,36.0,Male,Coimbatore,7867.78,Upi,Cancelled,user132@example.com
+CUST0133,Ananya,42.0,Male,Chennai,1654.19,Unknown,Completed,user133@example.com
+CUST0134,Meena,47.0,Male,Coimbatore,10985.69,Credit Card,Completed,user134@example.com
+CUST0135,Divya,28.0,Female,Madurai,14655.8,Upi,Pending,user135@example.com
+CUST0136,Priya,57.0,Male,Salem,4945.31,Credit Card,Cancelled,user136@example.com
+CUST0137,Meena,31.0,Male,Coimbatore,7052.83,Cash,Cancelled,user137@example.com
+CUST0138,Ananya,34.0,Male,Trichy,6515.46,Upi,Cancelled,user138@example.com
+CUST0139,Priya,63.0,Male,Coimbatore,1008.43,Upi,Completed,Not Provided
+CUST0140,Arun,47.0,Female,Coimbatore,10165.9,Upi,Completed,user140@example.com
+CUST0141,John,47.0,Female,Chennai,5461.73,Upi,Completed,user141@example.com
+CUST0142,Rahul,70.0,Male,Chennai,11865.09,Upi,Pending,user142@example.com
+CUST0143,Priya,66.0,Female,Salem,12523.77,Upi,Pending,user143@example.com
+CUST0144,Arun,45.0,Female,Trichy,12363.15,Cash,Cancelled,user144@example.com
+CUST0145,John,61.0,Female,Chennai,6395.82,Upi,Pending,user145@example.com
+CUST0146,Divya,36.0,Male,Madurai,4992.8,Cash,Cancelled,user146@example.com
+CUST0147,Ananya,44.0,Female,Madurai,11295.11,Cash,Completed,user147@example.com
+CUST0148,Rahul,48.0,Male,Trichy,12070.49,Credit Card,Completed,user148@example.com
+CUST0149,Divya,72.0,Male,Coimbatore,7496.05,Credit Card,Pending,user149@example.com
+CUST0150,Ananya,66.0,Female,Chennai,7373.34,Credit Card,Completed,user150@example.com
+CUST0151,Divya,45.0,Male,Coimbatore,2372.65,Upi,Completed,user151@example.com
+CUST0152,Priya,55.0,Female,Chennai,13216.26,Debit Card,Completed,user152@example.com
+CUST0153,John,29.0,Male,Chennai,1667.4,Debit Card,Cancelled,user153@example.com
+CUST0154,Priya,63.0,Female,Trichy,2514.5,Upi,Cancelled,user154@example.com
+CUST0155,Arun,49.0,Female,Coimbatore,8124.14,Credit Card,Completed,user155@example.com
+CUST0156,Unknown,48.0,Female,Coimbatore,1245.9,Credit Card,Cancelled,user156@example.com
+CUST0157,Rahul,61.0,Male,Chennai,1028.9,Upi,Cancelled,user157@example.com
+CUST0158,Meena,54.0,Female,Coimbatore,257.65,Credit Card,Pending,user158@example.com
+CUST0159,Meena,22.0,Male,Chennai,6685.67,Upi,Pending,user159@example.com
+CUST0160,Divya,34.0,Unknown,Coimbatore,11675.7,Credit Card,Cancelled,user160@example.com
+CUST0161,John,28.0,Female,Unknown,763.87,Credit Card,Cancelled,user161@example.com
+CUST0162,Karthik,59.0,Male,Trichy,9870.8,Credit Card,Cancelled,user162@example.com
+CUST0163,Arun,20.0,Female,Coimbatore,12391.13,Credit Card,Pending,user163@example.com
+CUST0164,Arun,29.0,Female,Salem,2728.01,Debit Card,Pending,user164@example.com
+CUST0165,Arun,52.0,Unknown,Salem,2416.24,Credit Card,Cancelled,user165@example.com
+CUST0166,Divya,57.0,Male,Madurai,12946.81,Upi,Cancelled,user166@example.com
+CUST0167,Priya,46.0,Male,Chennai,7373.34,Upi,Cancelled,user167@example.com
+CUST0168,Rahul,67.0,Male,Trichy,8199.39,Debit Card,Completed,user168@example.com
+CUST0169,Priya,70.0,Female,Salem,12333.2,Upi,Cancelled,user169@example.com
+CUST0170,Ananya,25.0,Female,Chennai,1618.15,Cash,Pending,user170@example.com
+CUST0171,Ananya,72.0,Female,Chennai,6068.6,Cash,Completed,user171@example.com
+CUST0172,Ananya,53.0,Female,Salem,11132.51,Credit Card,Completed,user172@example.com
+CUST0173,Divya,54.0,Male,Coimbatore,4047.42,Upi,Cancelled,user173@example.com
+CUST0174,Karthik,23.0,Female,Chennai,11346.85,Upi,Completed,user174@example.com
+CUST0175,Karthik,53.0,Male,Chennai,7686.63,Credit Card,Completed,user175@example.com
+CUST0176,Arun,59.0,Male,Coimbatore,11316.42,Cash,Cancelled,user176@example.com
+CUST0177,Unknown,51.0,Female,Coimbatore,7104.02,Cash,Pending,user177@example.com
+CUST0178,Rahul,22.0,Female,Madurai,5676.59,Debit Card,Completed,user178@example.com
+CUST0179,John,47.0,Female,Coimbatore,3483.04,Debit Card,Cancelled,user179@example.com
+CUST0180,Meena,71.0,Male,Salem,7373.34,Debit Card,Completed,user180@example.com
+CUST0181,John,59.0,Female,Coimbatore,7373.34,Debit Card,Completed,user181@example.com
+CUST0182,Rahul,25.0,Female,Chennai,2003.93,Debit Card,Completed,user182@example.com
+CUST0183,Arun,72.0,Male,Chennai,1518.24,Upi,Pending,user183@example.com
+CUST0184,Karthik,72.0,Male,Chennai,2850.3,Credit Card,Cancelled,user184@example.com
+CUST0185,Arun,27.0,Male,Madurai,2836.36,Cash,Pending,user185@example.com
+CUST0186,Arun,63.0,Female,Salem,12390.84,Credit Card,Completed,user186@example.com
+CUST0187,Rahul,41.0,Male,Madurai,6127.97,Upi,Completed,user187@example.com
+CUST0188,Arun,51.0,Female,Madurai,14858.23,Upi,Pending,user188@example.com
+CUST0189,Rahul,43.0,Unknown,Coimbatore,2273.87,Credit Card,Pending,user189@example.com
+CUST0190,Priya,62.0,Male,Chennai,9889.71,Credit Card,Completed,user190@example.com
+CUST0191,Karthik,74.0,Male,Chennai,6868.76,Credit Card,Cancelled,user191@example.com
+CUST0192,Karthik,63.0,Female,Coimbatore,6045.54,Upi,Completed,user192@example.com
+CUST0193,Meena,71.0,Female,Trichy,13157.49,Upi,Completed,user193@example.com
+CUST0194,Priya,47.0,Male,Madurai,14640.04,Debit Card,Pending,user194@example.com
+CUST0195,John,23.0,Unknown,Coimbatore,13124.67,Upi,Pending,Not Provided
+CUST0196,Ananya,32.0,Female,Trichy,3086.44,Debit Card,Completed,user196@example.com
+CUST0197,Priya,59.0,Male,Salem,3506.77,Debit Card,Pending,user197@example.com
+CUST0198,Ananya,51.0,Female,Coimbatore,9927.09,Upi,Cancelled,user198@example.com
+CUST0199,Priya,20.0,Male,Madurai,4513.98,Credit Card,Pending,user199@example.com
+CUST0200,John,23.0,Female,Coimbatore,11087.2,Debit Card,Completed,user200@example.com
+CUST0201,Priya,47.0,Female,Coimbatore,8604.7,Credit Card,Completed,user201@example.com
+CUST0202,John,53.0,Male,Coimbatore,8375.9,Credit Card,Pending,user202@example.com
+CUST0203,Arun,27.0,Female,Trichy,12471.07,Upi,Pending,user203@example.com
+CUST0204,Karthik,27.0,Male,Coimbatore,10730.36,Credit Card,Pending,user204@example.com
+CUST0205,Arun,25.0,Female,Coimbatore,642.02,Debit Card,Pending,user205@example.com
+CUST0206,Priya,47.0,Female,Coimbatore,979.52,Upi,Cancelled,Not Provided
+CUST0207,Divya,18.0,Female,Coimbatore,9122.99,Credit Card,Completed,user207@example.com
+CUST0208,John,50.0,Male,Coimbatore,7421.33,Upi,Completed,user208@example.com
+CUST0209,Priya,45.0,Female,Coimbatore,4087.72,Upi,Cancelled,user209@example.com
+CUST0210,Divya,44.0,Female,Coimbatore,6425.18,Debit Card,Pending,user210@example.com
+CUST0211,Priya,56.0,Female,Madurai,11429.18,Credit Card,Pending,user211@example.com
+CUST0212,Karthik,47.0,Male,Salem,12442.52,Debit Card,Pending,user212@example.com
+CUST0213,Divya,47.0,Male,Coimbatore,8528.04,Upi,Pending,user213@example.com
+CUST0214,Arun,61.0,Female,Chennai,5934.2,Credit Card,Pending,user214@example.com
+CUST0215,Karthik,70.0,Male,Trichy,4242.78,Cash,Completed,user215@example.com
+CUST0216,Priya,63.0,Male,Coimbatore,7948.3,Debit Card,Pending,user216@example.com
+CUST0217,Ananya,47.0,Female,Trichy,4892.56,Credit Card,Pending,user217@example.com
+CUST0218,Ananya,47.0,Male,Madurai,8570.4,Upi,Pending,user218@example.com
+CUST0219,Arun,31.0,Male,Madurai,7373.34,Credit Card,Completed,user219@example.com
+CUST0220,Unknown,52.0,Male,Salem,1224.67,Upi,Pending,user220@example.com
+CUST0221,Rahul,25.0,Female,Chennai,265.75,Upi,Completed,user221@example.com
+CUST0222,Arun,71.0,Unknown,Chennai,3381.09,Debit Card,Cancelled,Not Provided
+CUST0223,Karthik,47.0,Female,Trichy,13444.04,Upi,Completed,user223@example.com
+CUST0224,Rahul,24.0,Female,Chennai,9782.79,Upi,Pending,user224@example.com
+CUST0225,Karthik,62.0,Unknown,Salem,2786.42,Cash,Completed,user225@example.com
+CUST0226,Priya,24.0,Female,Chennai,13381.39,Upi,Pending,user226@example.com
+CUST0227,Divya,59.0,Male,Coimbatore,7181.85,Cash,Completed,user227@example.com
+CUST0228,Meena,22.0,Female,Salem,7272.35,Upi,Cancelled,user228@example.com
+CUST0229,Meena,45.0,Male,Salem,7373.34,Upi,Pending,user229@example.com
+CUST0230,Rahul,55.0,Female,Chennai,1127.43,Credit Card,Completed,user230@example.com
+CUST0231,Arun,47.0,Male,Chennai,3423.88,Credit Card,Completed,user231@example.com
+CUST0232,Divya,41.0,Male,Coimbatore,7373.34,Debit Card,Pending,user232@example.com
+CUST0233,Ananya,70.0,Female,Trichy,3133.43,Unknown,Cancelled,user233@example.com
+CUST0234,Divya,62.0,Male,Coimbatore,10273.02,Credit Card,Pending,user234@example.com
+CUST0235,Arun,29.0,Female,Coimbatore,3407.86,Cash,Pending,user235@example.com
+CUST0236,Karthik,56.0,Male,Chennai,1712.57,Cash,Pending,user236@example.com
+CUST0237,Karthik,59.0,Male,Salem,3303.03,Upi,Pending,user237@example.com
+CUST0238,Arun,37.0,Male,Chennai,6485.33,Credit Card,Cancelled,user238@example.com
+CUST0239,Priya,60.0,Female,Chennai,2848.04,Credit Card,Completed,user239@example.com
+CUST0240,Karthik,69.0,Male,Coimbatore,2236.71,Credit Card,Pending,user240@example.com
+CUST0241,Rahul,64.0,Female,Salem,12939.16,Debit Card,Pending,user241@example.com
+CUST0242,Meena,61.0,Male,Chennai,4975.86,Debit Card,Pending,user242@example.com
+CUST0243,Ananya,54.0,Female,Salem,5571.19,Credit Card,Pending,user243@example.com
+CUST0244,Karthik,33.0,Male,Chennai,1065.24,Cash,Cancelled,user244@example.com
+CUST0245,Karthik,63.0,Female,Coimbatore,5521.2,Upi,Pending,user245@example.com
+CUST0246,Ananya,38.0,Female,Coimbatore,4155.91,Upi,Pending,user246@example.com
+CUST0247,Divya,48.0,Female,Coimbatore,9254.65,Upi,Cancelled,user247@example.com
+CUST0248,Arun,35.0,Male,Madurai,3279.51,Credit Card,Pending,Not Provided
+CUST0249,Divya,35.0,Female,Chennai,13353.39,Credit Card,Pending,user249@example.com
+CUST0250,Ananya,26.0,Female,Chennai,13962.58,Upi,Pending,user250@example.com
+CUST0251,Rahul,72.0,Female,Coimbatore,1722.51,Upi,Cancelled,user251@example.com
+CUST0252,Arun,26.0,Male,Coimbatore,1834.19,Unknown,Completed,user252@example.com
+CUST0253,Rahul,22.0,Male,Trichy,1951.06,Credit Card,Pending,user253@example.com
+CUST0254,Priya,47.0,Male,Madurai,9388.65,Upi,Pending,user254@example.com
+CUST0255,Karthik,49.0,Female,Trichy,2049.04,Debit Card,Completed,user255@example.com
+CUST0256,Rahul,42.0,Male,Madurai,12822.64,Debit Card,Pending,user256@example.com
+CUST0257,Karthik,60.0,Female,Madurai,11375.5,Debit Card,Completed,user257@example.com
+CUST0258,Ananya,39.0,Female,Trichy,12342.18,Debit Card,Cancelled,user258@example.com
+CUST0259,Rahul,25.0,Female,Salem,8009.39,Cash,Completed,user259@example.com
+CUST0260,Meena,47.0,Male,Trichy,14950.99,Upi,Cancelled,user260@example.com
+CUST0261,Divya,28.0,Female,Madurai,901.58,Upi,Completed,user261@example.com
+CUST0262,Rahul,49.0,Female,Madurai,6168.66,Upi,Cancelled,user262@example.com
+CUST0263,Priya,72.0,Male,Chennai,5028.07,Upi,Cancelled,user263@example.com
+CUST0264,John,71.0,Male,Trichy,14242.52,Credit Card,Completed,user264@example.com
+CUST0265,John,38.0,Female,Trichy,7373.34,Cash,Cancelled,user265@example.com
+CUST0266,Meena,62.0,Unknown,Coimbatore,12141.32,Cash,Cancelled,user266@example.com
+CUST0267,Arun,52.0,Male,Salem,2762.53,Upi,Completed,user267@example.com
+CUST0268,Priya,45.0,Male,Salem,14684.85,Upi,Completed,user268@example.com
+CUST0269,Meena,47.0,Female,Chennai,7604.93,Credit Card,Pending,user269@example.com
+CUST0270,Meena,39.0,Male,Coimbatore,7373.34,Credit Card,Pending,user270@example.com
+CUST0271,Priya,55.0,Male,Madurai,14570.55,Credit Card,Cancelled,user271@example.com
+CUST0272,Ananya,74.0,Male,Madurai,5865.8,Upi,Pending,user272@example.com
+CUST0273,Rahul,18.0,Female,Madurai,6113.49,Cash,Cancelled,user273@example.com
+CUST0274,John,58.0,Male,Madurai,8875.1,Upi,Completed,user274@example.com
+CUST0275,Arun,66.0,Male,Chennai,2138.78,Debit Card,Cancelled,user275@example.com
+CUST0276,Arun,72.0,Male,Chennai,4986.01,Credit Card,Completed,user276@example.com
+CUST0277,Arun,42.0,Female,Madurai,3099.82,Credit Card,Cancelled,user277@example.com
+CUST0278,Divya,24.0,Male,Coimbatore,1773.43,Debit Card,Pending,user278@example.com
+CUST0279,Ananya,47.0,Male,Madurai,13025.63,Credit Card,Pending,user279@example.com
+CUST0280,Ananya,66.0,Female,Trichy,8942.63,Upi,Cancelled,user280@example.com
+CUST0281,Priya,68.0,Male,Chennai,5540.42,Credit Card,Completed,user281@example.com
+CUST0282,Arun,54.0,Male,Madurai,6277.87,Upi,Pending,user282@example.com
+CUST0283,Karthik,24.0,Male,Chennai,6614.91,Credit Card,Completed,user283@example.com
+CUST0284,Arun,24.0,Male,Coimbatore,9588.95,Credit Card,Completed,user284@example.com
+CUST0285,Arun,45.0,Male,Chennai,13919.85,Upi,Pending,user285@example.com
+CUST0286,John,51.0,Male,Coimbatore,14008.5,Upi,Cancelled,user286@example.com
+CUST0287,Rahul,19.0,Female,Coimbatore,6024.51,Credit Card,Completed,user287@example.com
+CUST0288,Meena,57.0,Female,Chennai,5106.62,Debit Card,Completed,user288@example.com
+CUST0289,Meena,49.0,Male,Salem,6902.94,Debit Card,Pending,user289@example.com
+CUST0290,Arun,18.0,Female,Chennai,8627.03,Debit Card,Pending,user290@example.com
+CUST0291,Divya,23.0,Female,Trichy,7061.81,Upi,Completed,user291@example.com
+CUST0292,Priya,43.0,Female,Coimbatore,9966.61,Upi,Completed,user292@example.com
+CUST0293,John,59.0,Male,Madurai,8427.39,Debit Card,Pending,user293@example.com
+CUST0294,Priya,65.0,Male,Coimbatore,4980.55,Debit Card,Completed,user294@example.com
+CUST0295,Meena,42.0,Female,Salem,5349.53,Debit Card,Pending,user295@example.com
+CUST0296,Meena,34.0,Female,Coimbatore,5834.24,Upi,Pending,user296@example.com
+CUST0297,Divya,73.0,Female,Coimbatore,1645.94,Debit Card,Completed,user297@example.com
+CUST0298,Arun,44.0,Male,Coimbatore,2699.42,Credit Card,Completed,user298@example.com
+CUST0299,Priya,35.0,Female,Unknown,10915.93,Cash,Completed,user299@example.com
+CUST0300,Ananya,43.0,Male,Salem,5989.18,Upi,Completed,user300@example.com
+CUST0301,Priya,18.0,Male,Chennai,3414.45,Cash,Pending,user301@example.com
+CUST0302,Divya,35.0,Male,Salem,8549.42,Debit Card,Cancelled,user302@example.com
+CUST0303,Ananya,47.0,Male,Salem,11394.21,Cash,Pending,user303@example.com
+CUST0304,John,70.0,Female,Coimbatore,4046.98,Debit Card,Completed,user304@example.com
+CUST0305,Meena,60.0,Female,Chennai,12445.15,Credit Card,Completed,user305@example.com
+CUST0306,Rahul,62.0,Male,Chennai,13930.7,Debit Card,Pending,user306@example.com
+CUST0307,Priya,49.0,Female,Chennai,9061.57,Debit Card,Completed,user307@example.com
+CUST0308,Meena,24.0,Female,Salem,10116.98,Credit Card,Completed,user308@example.com
+CUST0309,Priya,40.0,Male,Chennai,1025.5,Credit Card,Cancelled,user309@example.com
+CUST0310,Ananya,74.0,Female,Coimbatore,14196.42,Credit Card,Completed,user310@example.com
+CUST0311,Karthik,20.0,Female,Coimbatore,6039.15,Cash,Pending,user311@example.com
+CUST0312,Karthik,68.0,Male,Trichy,13877.53,Upi,Cancelled,user312@example.com
+CUST0313,Ananya,57.0,Male,Trichy,8789.92,Credit Card,Completed,user313@example.com
+CUST0314,Priya,34.0,Female,Salem,318.13,Debit Card,Cancelled,user314@example.com
+CUST0315,Rahul,62.0,Female,Coimbatore,818.49,Upi,Pending,user315@example.com
+CUST0316,Karthik,65.0,Female,Chennai,10286.18,Credit Card,Completed,user316@example.com
+CUST0317,Karthik,20.0,Male,Coimbatore,8549.35,Cash,Cancelled,user317@example.com
+CUST0318,Karthik,24.0,Female,Coimbatore,641.35,Upi,Pending,user318@example.com
+CUST0319,John,55.0,Male,Chennai,11216.03,Debit Card,Completed,user319@example.com
+CUST0320,Divya,74.0,Male,Madurai,12819.14,Credit Card,Pending,user320@example.com
+CUST0321,Priya,19.0,Male,Madurai,7572.16,Credit Card,Completed,user321@example.com
+CUST0322,Ananya,55.0,Female,Chennai,7119.92,Credit Card,Completed,user322@example.com
+CUST0323,Unknown,25.0,Female,Madurai,330.73,Upi,Cancelled,user323@example.com
+CUST0324,John,55.0,Female,Coimbatore,11853.08,Cash,Completed,user324@example.com
+CUST0325,John,53.0,Female,Chennai,5128.06,Upi,Cancelled,user325@example.com
+CUST0326,Rahul,23.0,Female,Coimbatore,7373.34,Upi,Pending,user326@example.com
+CUST0327,Rahul,56.0,Male,Chennai,5752.64,Credit Card,Pending,user327@example.com
+CUST0328,Ananya,69.0,Male,Coimbatore,8584.9,Debit Card,Cancelled,user328@example.com
+CUST0329,Rahul,67.0,Male,Trichy,4237.54,Upi,Completed,user329@example.com
+CUST0330,Meena,19.0,Male,Coimbatore,2618.68,Credit Card,Completed,user330@example.com
+CUST0331,Meena,32.0,Male,Madurai,11679.89,Cash,Pending,user331@example.com
+CUST0332,Priya,31.0,Male,Coimbatore,7574.71,Credit Card,Pending,user332@example.com
+CUST0333,Priya,43.0,Male,Trichy,8163.2,Debit Card,Pending,user333@example.com
+CUST0334,Divya,26.0,Male,Chennai,14489.89,Credit Card,Completed,user334@example.com
+CUST0335,Arun,66.0,Female,Madurai,14462.8,Credit Card,Completed,user335@example.com
+CUST0336,Divya,62.0,Female,Chennai,12870.72,Debit Card,Completed,user336@example.com
+CUST0337,John,64.0,Female,Coimbatore,3017.24,Cash,Completed,user337@example.com
+CUST0338,Priya,47.0,Female,Madurai,9015.52,Credit Card,Cancelled,user338@example.com
+CUST0339,Rahul,18.0,Male,Coimbatore,13202.67,Credit Card,Pending,user339@example.com
+CUST0340,John,69.0,Male,Salem,5773.34,Credit Card,Pending,user340@example.com
+CUST0341,Karthik,47.0,Female,Madurai,1741.32,Cash,Pending,user341@example.com
+CUST0342,Priya,55.0,Male,Chennai,12211.7,Debit Card,Cancelled,user342@example.com
+CUST0343,Meena,69.0,Male,Chennai,7356.01,Credit Card,Cancelled,user343@example.com
+CUST0344,Meena,20.0,Female,Chennai,8574.79,Cash,Pending,user344@example.com
+CUST0345,John,18.0,Female,Chennai,14736.63,Cash,Pending,user345@example.com
+CUST0346,Priya,18.0,Female,Trichy,9206.37,Upi,Cancelled,user346@example.com
+CUST0347,John,26.0,Female,Madurai,6518.45,Cash,Completed,user347@example.com
+CUST0348,John,20.0,Male,Salem,5707.27,Credit Card,Pending,user348@example.com
+CUST0349,Rahul,64.0,Male,Salem,6409.88,Credit Card,Completed,user349@example.com
+CUST0350,Rahul,52.0,Female,Coimbatore,1996.39,Upi,Pending,user350@example.com
+CUST0351,Meena,73.0,Male,Chennai,11972.57,Credit Card,Completed,user351@example.com
+CUST0352,Ananya,63.0,Male,Coimbatore,12606.32,Credit Card,Completed,user352@example.com
+CUST0353,Priya,72.0,Male,Salem,4444.86,Credit Card,Completed,user353@example.com
+CUST0354,Arun,31.0,Female,Coimbatore,4731.0,Upi,Pending,user354@example.com
+CUST0355,John,47.0,Female,Chennai,7373.34,Credit Card,Cancelled,user355@example.com
+CUST0356,John,66.0,Male,Chennai,603.56,Upi,Completed,user356@example.com
+CUST0357,Rahul,31.0,Male,Madurai,7926.75,Credit Card,Pending,Not Provided
+CUST0358,John,21.0,Male,Trichy,7089.22,Credit Card,Completed,user358@example.com
+CUST0359,Ananya,56.0,Male,Salem,10429.37,Unknown,Pending,user359@example.com
+CUST0360,Karthik,63.0,Male,Chennai,2660.03,Cash,Cancelled,user360@example.com
+CUST0361,Divya,73.0,Male,Chennai,10107.88,Credit Card,Cancelled,user361@example.com
+CUST0362,John,70.0,Male,Madurai,5806.83,Upi,Completed,user362@example.com
+CUST0363,Rahul,24.0,Male,Chennai,9376.04,Credit Card,Pending,user363@example.com
+CUST0364,John,62.0,Female,Madurai,841.4,Upi,Completed,user364@example.com
+CUST0365,Ananya,66.0,Female,Chennai,7060.48,Credit Card,Completed,user365@example.com
+CUST0366,Meena,57.0,Male,Madurai,7953.2,Upi,Completed,user366@example.com
+CUST0367,Arun,64.0,Female,Chennai,3411.31,Cash,Cancelled,user367@example.com
+CUST0368,Priya,65.0,Male,Chennai,2309.45,Debit Card,Pending,user368@example.com
+CUST0369,Ananya,43.0,Female,Chennai,3030.0,Upi,Pending,user369@example.com
+CUST0370,Divya,20.0,Female,Chennai,5326.08,Credit Card,Completed,user370@example.com
+CUST0371,Priya,44.0,Female,Chennai,1677.95,Credit Card,Completed,user371@example.com
+CUST0372,Karthik,29.0,Male,Coimbatore,14222.97,Debit Card,Completed,user372@example.com
+CUST0373,Arun,24.0,Male,Trichy,6223.66,Debit Card,Pending,user373@example.com
+CUST0374,Priya,25.0,Male,Coimbatore,12182.3,Cash,Cancelled,user374@example.com
+CUST0375,John,57.0,Female,Madurai,14622.65,Upi,Completed,user375@example.com
+CUST0376,Ananya,46.0,Female,Chennai,1440.85,Cash,Completed,user376@example.com
+CUST0377,Karthik,48.0,Female,Coimbatore,9862.12,Cash,Completed,user377@example.com
+CUST0378,Karthik,60.0,Male,Coimbatore,13103.28,Cash,Pending,user378@example.com
+CUST0379,Arun,49.0,Unknown,Chennai,9604.96,Credit Card,Completed,user379@example.com
+CUST0380,Priya,53.0,Female,Chennai,6578.14,Upi,Completed,user380@example.com
+CUST0381,Ananya,22.0,Female,Madurai,6608.38,Upi,Pending,user381@example.com
+CUST0382,John,66.0,Female,Unknown,779.51,Upi,Pending,user382@example.com
+CUST0383,John,43.0,Male,Coimbatore,8135.36,Credit Card,Cancelled,user383@example.com
+CUST0384,Rahul,26.0,Female,Chennai,14904.76,Credit Card,Cancelled,user384@example.com
+CUST0385,Ananya,64.0,Male,Unknown,14390.94,Upi,Completed,user385@example.com
+CUST0386,Ananya,59.0,Female,Coimbatore,845.89,Debit Card,Cancelled,user386@example.com
+CUST0387,Ananya,21.0,Female,Trichy,10660.51,Upi,Completed,user387@example.com
+CUST0388,Divya,29.0,Female,Madurai,4701.03,Upi,Completed,user388@example.com
+CUST0389,John,18.0,Female,Chennai,13569.09,Debit Card,Completed,user389@example.com
+CUST0390,Rahul,33.0,Female,Salem,915.44,Upi,Pending,user390@example.com
+CUST0391,Karthik,23.0,Female,Coimbatore,14054.14,Debit Card,Cancelled,user391@example.com
+CUST0392,Rahul,58.0,Female,Coimbatore,12602.77,Cash,Pending,user392@example.com
+CUST0393,Priya,47.0,Female,Coimbatore,7373.34,Unknown,Cancelled,user393@example.com
+CUST0394,Meena,73.0,Male,Trichy,1132.41,Debit Card,Pending,user394@example.com
+CUST0395,Unknown,60.0,Female,Chennai,12561.94,Upi,Completed,user395@example.com
+CUST0396,Divya,52.0,Female,Chennai,2547.43,Upi,Pending,user396@example.com
+CUST0397,Ananya,47.0,Female,Trichy,8139.75,Upi,Cancelled,user397@example.com
+CUST0398,Rahul,21.0,Female,Coimbatore,13757.24,Credit Card,Completed,user398@example.com
+CUST0399,Priya,22.0,Male,Chennai,8619.86,Credit Card,Pending,user399@example.com
+CUST0400,Priya,53.0,Female,Madurai,6109.19,Upi,Pending,user400@example.com
+CUST0401,John,18.0,Female,Salem,6813.99,Upi,Cancelled,user401@example.com
+CUST0402,Divya,20.0,Unknown,Salem,1180.98,Credit Card,Pending,user402@example.com
+CUST0403,Priya,30.0,Female,Chennai,14539.1,Credit Card,Cancelled,user403@example.com
+CUST0404,John,68.0,Female,Coimbatore,4832.15,Credit Card,Completed,user404@example.com
+CUST0405,Arun,44.0,Female,Madurai,3043.11,Upi,Pending,user405@example.com
+CUST0406,Meena,58.0,Male,Coimbatore,4469.2,Upi,Completed,user406@example.com
+CUST0407,Arun,41.0,Male,Madurai,14474.5,Upi,Completed,user407@example.com
+CUST0408,Rahul,27.0,Female,Coimbatore,1640.72,Cash,Pending,user408@example.com
+CUST0409,John,39.0,Male,Chennai,13042.72,Cash,Completed,user409@example.com
+CUST0410,Ananya,23.0,Female,Coimbatore,10690.7,Upi,Pending,user410@example.com
+CUST0411,Rahul,61.0,Male,Unknown,12492.78,Credit Card,Pending,user411@example.com
+CUST0412,Rahul,28.0,Female,Coimbatore,14644.49,Credit Card,Pending,user412@example.com
+CUST0413,Unknown,39.0,Female,Chennai,12671.78,Debit Card,Completed,user413@example.com
+CUST0414,Rahul,73.0,Male,Chennai,14164.89,Credit Card,Cancelled,user414@example.com
+CUST0415,Ananya,51.0,Female,Madurai,2122.3,Cash,Completed,user415@example.com
+CUST0416,Karthik,44.0,Male,Salem,11987.88,Upi,Completed,user416@example.com
+CUST0417,John,48.0,Female,Coimbatore,8298.72,Cash,Completed,user417@example.com
+CUST0418,Ananya,62.0,Male,Salem,8266.56,Credit Card,Pending,user418@example.com
+CUST0419,Priya,32.0,Female,Salem,13509.09,Credit Card,Completed,user419@example.com
+CUST0420,Meena,54.0,Male,Salem,14584.11,Debit Card,Completed,user420@example.com
+CUST0421,John,67.0,Female,Madurai,10646.37,Cash,Pending,user421@example.com
+CUST0422,Karthik,50.0,Female,Salem,7373.34,Upi,Completed,user422@example.com
+CUST0423,Divya,43.0,Unknown,Chennai,6981.96,Cash,Cancelled,Not Provided
+CUST0424,Meena,26.0,Male,Salem,5948.54,Upi,Cancelled,user424@example.com
+CUST0425,Arun,32.0,Female,Madurai,5583.59,Cash,Completed,user425@example.com
+CUST0426,Rahul,71.0,Male,Chennai,6024.73,Credit Card,Cancelled,user426@example.com
+CUST0427,Divya,48.0,Male,Madurai,1573.86,Upi,Cancelled,Not Provided
+CUST0428,Divya,35.0,Female,Chennai,1392.18,Credit Card,Completed,user428@example.com
+CUST0429,Ananya,41.0,Female,Coimbatore,11753.08,Upi,Completed,user429@example.com
+CUST0430,Karthik,50.0,Male,Coimbatore,6829.58,Debit Card,Completed,user430@example.com
+CUST0431,Ananya,48.0,Male,Chennai,13977.6,Debit Card,Completed,Not Provided
+CUST0432,Karthik,57.0,Female,Salem,9280.26,Upi,Completed,user432@example.com
+CUST0433,Divya,32.0,Female,Chennai,768.85,Debit Card,Completed,user433@example.com
+CUST0434,Rahul,55.0,Female,Coimbatore,2573.47,Upi,Completed,user434@example.com
+CUST0435,Arun,43.0,Female,Coimbatore,3285.84,Debit Card,Completed,user435@example.com
+CUST0436,Ananya,71.0,Male,Coimbatore,14642.11,Cash,Pending,user436@example.com
+CUST0437,Meena,27.0,Male,Madurai,3475.89,Debit Card,Cancelled,user437@example.com
+CUST0438,John,26.0,Female,Salem,7857.4,Cash,Cancelled,user438@example.com
+CUST0439,Ananya,44.0,Female,Coimbatore,14058.61,Credit Card,Completed,user439@example.com
+CUST0440,Arun,46.0,Female,Coimbatore,14663.59,Upi,Cancelled,user440@example.com
+CUST0441,John,57.0,Male,Coimbatore,3736.32,Credit Card,Cancelled,user441@example.com
+CUST0442,Priya,41.0,Female,Coimbatore,974.49,Credit Card,Pending,user442@example.com
+CUST0443,Unknown,70.0,Female,Coimbatore,2515.63,Upi,Pending,user443@example.com
+CUST0444,Arun,45.0,Male,Chennai,1184.1,Debit Card,Pending,user444@example.com
+CUST0445,Meena,25.0,Male,Madurai,3128.08,Credit Card,Completed,user445@example.com
+CUST0446,Karthik,24.0,Male,Chennai,8636.4,Upi,Completed,user446@example.com
+CUST0447,Priya,73.0,Female,Coimbatore,13708.62,Debit Card,Completed,user447@example.com
+CUST0448,John,25.0,Female,Coimbatore,8173.98,Cash,Pending,user448@example.com
+CUST0449,Meena,72.0,Male,Chennai,9483.35,Cash,Pending,user449@example.com
+CUST0450,Priya,33.0,Male,Madurai,3227.54,Upi,Completed,user450@example.com
+CUST0451,John,23.0,Female,Coimbatore,12058.61,Upi,Pending,user451@example.com
+CUST0452,John,35.0,Male,Unknown,9362.39,Credit Card,Pending,user452@example.com
+CUST0453,Arun,53.0,Male,Chennai,12996.02,Upi,Completed,user453@example.com
+CUST0454,Ananya,42.0,Female,Salem,14245.44,Upi,Cancelled,user454@example.com
+CUST0455,Meena,62.0,Female,Coimbatore,5381.54,Upi,Cancelled,user455@example.com
+CUST0456,Meena,52.0,Male,Madurai,1586.04,Credit Card,Pending,user456@example.com
+CUST0457,Rahul,40.0,Female,Salem,3582.45,Upi,Cancelled,user457@example.com
+CUST0458,Karthik,54.0,Male,Salem,6708.16,Credit Card,Completed,user458@example.com
+CUST0459,Divya,73.0,Female,Trichy,14198.98,Credit Card,Completed,user459@example.com
+CUST0460,Ananya,41.0,Female,Coimbatore,5830.07,Upi,Pending,user460@example.com
+CUST0461,Karthik,26.0,Male,Chennai,11618.9,Upi,Pending,user461@example.com
+CUST0462,Rahul,41.0,Female,Coimbatore,8222.03,Credit Card,Pending,user462@example.com
+CUST0463,Karthik,65.0,Male,Chennai,2946.43,Credit Card,Completed,user463@example.com
+CUST0464,Arun,30.0,Male,Chennai,4980.83,Credit Card,Pending,user464@example.com
+CUST0465,Ananya,72.0,Female,Unknown,9884.58,Upi,Completed,user465@example.com
+CUST0466,John,51.0,Male,Chennai,10174.59,Upi,Pending,user466@example.com
+CUST0467,Rahul,52.0,Female,Madurai,6662.71,Cash,Completed,user467@example.com
+CUST0468,Meena,36.0,Male,Salem,3622.52,Unknown,Pending,user468@example.com
+CUST0469,Rahul,70.0,Male,Chennai,10898.12,Cash,Cancelled,user469@example.com
+CUST0470,John,20.0,Male,Coimbatore,2740.88,Credit Card,Completed,user470@example.com
+CUST0471,Unknown,35.0,Female,Chennai,14065.88,Debit Card,Cancelled,user471@example.com
+CUST0472,Divya,41.0,Male,Coimbatore,7373.34,Upi,Pending,user472@example.com
+CUST0473,Arun,45.0,Male,Trichy,1832.86,Upi,Completed,user473@example.com
+CUST0474,Arun,45.0,Female,Madurai,7590.3,Credit Card,Pending,user474@example.com
+CUST0475,Karthik,26.0,Female,Salem,7913.36,Debit Card,Completed,user475@example.com
+CUST0476,Divya,30.0,Female,Chennai,7745.85,Debit Card,Completed,user476@example.com
+CUST0477,Divya,23.0,Male,Coimbatore,6690.85,Cash,Completed,user477@example.com
+CUST0478,Ananya,50.0,Male,Madurai,14923.52,Cash,Pending,user478@example.com
+CUST0479,Karthik,37.0,Female,Chennai,7422.64,Upi,Cancelled,user479@example.com
+CUST0480,Ananya,50.0,Male,Chennai,7299.71,Upi,Completed,user480@example.com
+CUST0481,Priya,51.0,Male,Trichy,6471.05,Upi,Cancelled,user481@example.com
+CUST0482,Divya,58.0,Male,Trichy,1235.68,Debit Card,Completed,user482@example.com
+CUST0483,Priya,49.0,Female,Chennai,8996.11,Upi,Completed,user483@example.com
+CUST0484,Divya,54.0,Male,Chennai,3612.52,Debit Card,Completed,user484@example.com
+CUST0485,Arun,51.0,Male,Trichy,9654.73,Upi,Pending,user485@example.com
+CUST0486,Rahul,55.0,Female,Chennai,999.79,Credit Card,Pending,user486@example.com
+CUST0487,Priya,53.0,Male,Unknown,14725.46,Upi,Pending,user487@example.com
+CUST0488,Meena,36.0,Male,Coimbatore,7167.82,Credit Card,Completed,user488@example.com
+CUST0489,Divya,32.0,Male,Coimbatore,13477.14,Unknown,Cancelled,user489@example.com
+CUST0490,Meena,62.0,Female,Coimbatore,7264.53,Upi,Cancelled,user490@example.com
+CUST0491,John,37.0,Female,Salem,1139.88,Credit Card,Completed,user491@example.com
+CUST0492,Divya,49.0,Male,Salem,7373.34,Cash,Completed,user492@example.com
+CUST0493,Divya,29.0,Male,Madurai,9810.71,Upi,Completed,user493@example.com
+CUST0494,Meena,42.0,Female,Trichy,11780.92,Upi,Pending,user494@example.com
+CUST0495,Priya,48.0,Male,Chennai,6565.51,Credit Card,Cancelled,user495@example.com
+CUST0496,Arun,53.0,Male,Chennai,9659.57,Cash,Pending,user496@example.com
+CUST0497,Ananya,48.0,Female,Salem,12879.38,Credit Card,Completed,user497@example.com
+CUST0498,Priya,38.0,Male,Coimbatore,9558.22,Upi,Pending,user498@example.com
+CUST0499,John,72.0,Male,Coimbatore,5378.19,Credit Card,Completed,Not Provided
+CUST0500,Arun,47.0,Female,Coimbatore,10022.31,Upi,Cancelled,user500@example.com
