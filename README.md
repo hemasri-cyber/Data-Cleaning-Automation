@@ -47,10 +47,10 @@ The project uses a sample customer dataset containing:
 <img width="1433" height="803" alt="image" src="https://github.com/user-attachments/assets/428d8a48-3e31-4224-a1f4-9dfbd9605468" />
 The Power BI dashboard presents customer distribution by gender, city, payment method, and order status, along with key data-cleaning metrics.
 
-##Conclusion
+## Conclusion
 This project demonstrates how Python automation can improve data quality by reducing duplicates, handling missing values, and standardizing inconsistent data. The cleaned dataset can be used for further analysis and visualization in Power BI.
 
-##Internship Details
+## Internship Details
 Organization: CodTech
 Domain: Data Analytics
 Intern ID: CITS9803
